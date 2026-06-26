@@ -4,7 +4,7 @@ Tools for extracting playable MP4 videos from Feit Electric floodlight camera re
 
 ## Background
 
-Feit Electric cameras (e.g. the CAM/FLOODLT/WIFI series) store motion-triggered recordings on a local SD card in a proprietary `.media` format. When you access the SD card directly, recordings are organized under a `DCIM/` directory:
+Feit Electric cameras (e.g. the CAM/FLOODLT/WIFI series) store motion-triggered recordings on a local SD card in a undocumented `.media` format. When you access the SD card directly, recordings are organized under a `DCIM/` directory:
 
 ```
 DCIM/
@@ -24,7 +24,7 @@ Inside each session directory, `.media` files are numbered in 10-second incremen
 
 ### The `.media` format
 
-`.media` files are **not** standard video containers — they cannot be opened directly by ffmpeg, QuickTime, or any media player. Each file is a proprietary binary format consisting of a sequence of variable-length packets.
+`.media` files are **not** standard video containers — they cannot be opened directly by ffmpeg, QuickTime, or any media player. Each file is a undocumented binary format consisting of a sequence of variable-length packets.
 
 #### Packet structure
 
